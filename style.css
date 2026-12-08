@@ -1,0 +1,28 @@
+/* ===== FILE CSS: mengatur tampilan aplikasi ===== */
+* { box-sizing: border-box; } /* lebar elemen sudah termasuk padding dan border */
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #222; background: #fff; } /* pengaturan dasar halaman */
+.header { text-align: center; padding-top: 20px; } /* header sekolah rata tengah */
+.logo { width: auto; height: 44px; } /* logo sekolah */
+.header h1, .header h2 { margin: 0; font-size: 11px; } /* judul aplikasi dan nama sekolah */
+.header h1 { margin-top: 6px; } /* jarak judul dari logo */
+.header p { margin: 0 0 6px; font-size: 7px; } /* alamat sekolah (huruf kecil) */
+.garis { border: 0; border-top: 3px double #000; margin: 0 0 14px; } /* garis ganda di bawah header */
+.konten { width: 92%; max-width: 1100px; margin: 0 auto; padding-bottom: 40px; } /* wadah isi utama di tengah */
+.form { width: 100%; max-width: 240px; margin: 0 auto 24px; } /* form sempit di tengah */
+.form label { display: block; font-size: 8px; margin-top: 6px; } /* label form satu baris sendiri */
+.form input { width: 100%; height: 22px; padding: 2px 4px; border: 1px solid #aaa; border-radius: 2px; font-size: 11px; } /* kolom isian */
+.form button { margin-top: 10px; padding: 4px 10px; background: #4caf50; color: #fff; border: 0; border-radius: 3px; font-size: 9px; cursor: pointer; } /* tombol hijau Tambah Data */
+.form button:hover { background: #3e9142; } /* tombol lebih gelap saat disorot mouse */
+.judul-tabel { margin: 18px 0 8px; font-size: 11px; } /* judul di atas tabel */
+table { width: 100%; border-collapse: collapse; font-size: 7px; } /* semua tabel: lebar penuh, huruf kecil */
+th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #e3e3e3; } /* sel tabel */
+th { background: #f2f2f2; font-weight: bold; } /* judul kolom abu-abu */
+tbody tr:nth-child(even) { background: #fafafa; } /* baris genap sedikit berbeda */
+.lulus { color: #2e8b2e; } /* keterangan Lulus warna hijau */
+.tidak-lulus { color: #d62828; } /* keterangan Tidak Lulus warna merah */
+a { color: #0000ee; } /* link berwarna biru */
+.error { max-width: 240px; margin: 0 auto 10px; padding: 6px 8px; background: #fdecea; color: #b71c1c; border: 1px solid #f5c6cb; font-size: 9px; } /* kotak pesan kesalahan */
+.halaman-detail { padding: 20px 24px; font-size: 12px; } /* halaman detail: jarak dalam dan huruf lebih besar */
+.judul-detail { margin: 0 0 14px; font-size: 15px; } /* judul "Detail Nilai Siswa" */
+.tabel-detail { width: auto; font-size: 11px; border: 1px solid #e3e3e3; margin-bottom: 14px; } /* tabel pada halaman detail */
+.tabel-detail th, .tabel-detail td { padding: 6px 14px; } /* sel tabel detail lebih lega */
